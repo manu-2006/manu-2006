@@ -4,7 +4,7 @@
 
 I build practical software at the intersection of **AI, web engineering, and real-world problem solving**. I enjoy turning ideas into useful products — from intelligent applications and computer vision projects to polished, responsive web experiences.
 
-📍 Bengaluru, India · 🌐 [Portfolio](https://manu-2006.github.io/portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/manu-kumar-p) · ✉️ [Email](mailto:its.manukumar13@gmail.com)
+📍 Bengaluru, India · 🌐 [Portfolio](https://manu-ai-psi.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/manu-kumar-p) · ✉️ [Email](mailto:its.manukumar13@gmail.com)
 
 ---
 
@@ -21,7 +21,7 @@ I build practical software at the intersection of **AI, web engineering, and rea
 |---|---|---|
 | [AI Digital Twin Hacker](https://github.com/manu-2006/AI-Digital-Twin-Hacker) | AI-assisted website security analysis, vulnerability scanning, and risk insights | Python · Flask · Security |
 | [AgriVision](https://github.com/manu-2006/Agrivision) | Plant disease detection using machine learning and image analysis | Python · TensorFlow · Computer Vision |
-| [Portfolio](https://manu-2006.github.io/portfolio/) | My projects, skills, and developer journey | HTML · CSS · JavaScript |
+| [Portfolio](https://manu-ai-psi.vercel.app/) | My projects, skills, and developer journey | HTML · CSS · JavaScript |
 
 > **Currently exploring:** LayerCraft — an AI-assisted poster editor focused on preserving Kannada and other Indian-language text as editable Unicode layers.
 
@@ -62,7 +62,7 @@ I build practical software at the intersection of **AI, web engineering, and rea
 
 I'm always interested in learning, collaborating, and building meaningful things.
 
-- 🌐 Website: [manu-2006.github.io/portfolio](https://manu-2006.github.io/portfolio/)
+- 🌐 Website: [manu-ai-psi.vercel.app](https://manu-ai-psi.vercel.app/)
 - 💼 LinkedIn: [manu-kumar-p](https://www.linkedin.com/in/manu-kumar-p)
 - 📧 Email: [its.manukumar13@gmail.com](mailto:its.manukumar13@gmail.com)
 
