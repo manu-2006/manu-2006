@@ -1,69 +1,59 @@
 # Hey, I'm Manu Kumar P 👋
 
-### AI-focused Software Developer · Full-Stack Builder · MCA Student
+### Student & Technology Enthusiast
 
-I build practical software at the intersection of **AI, web engineering, and real-world problem solving**. I enjoy turning ideas into useful products — from intelligent applications and computer vision projects to polished, responsive web experiences.
+I enjoy learning about technology and building practical projects with software, AI, and web development. I like exploring how things work, solving problems, and improving my skills by creating hands-on projects.
 
-📍 Bengaluru, India · 🌐 [Portfolio](https://manu-ai-psi.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/manu-kumar-p) · ✉️ [Email](mailto:its.manukumar13@gmail.com)
+📍 Bengaluru, India · 🌐 [Personal Website](https://manu-ai-psi.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/manu-kumar-p) · ✉️ [Email](mailto:its.manukumar13@gmail.com)
 
 ---
 
-## What I'm working towards
+## Areas I'm interested in
 
-- Building useful AI-powered applications and developer tools
-- Strengthening my skills in Python, backend engineering, and full-stack development
-- Exploring computer vision, OCR, and Indian-language technology
-- Shipping projects with clean UX, reliable functionality, and maintainable code
+- Artificial intelligence and machine learning
+- Web development and software projects
+- Python programming and backend development
+- Computer vision and image processing
+- Learning new tools and technologies through hands-on work
 
 ## Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [AI Digital Twin Hacker](https://github.com/manu-2006/AI-Digital-Twin-Hacker) | AI-assisted website security analysis, vulnerability scanning, and risk insights | Python · Flask · Security |
-| [AgriVision](https://github.com/manu-2006/Agrivision) | Plant disease detection using machine learning and image analysis | Python · TensorFlow · Computer Vision |
-| [Portfolio](https://manu-ai-psi.vercel.app/) | My projects, skills, and developer journey | HTML · CSS · JavaScript |
+### [AgriVision](https://github.com/manu-2006/Agrivision)
+A plant disease detection application that analyzes leaf images and provides prediction results and treatment suggestions.
 
-> **Currently exploring:** LayerCraft — an AI-assisted poster editor focused on preserving Kannada and other Indian-language text as editable Unicode layers.
+**Technologies:** Python · Flask · TensorFlow/Keras · OpenCV
 
-## Tech stack
+### [AI Digital Twin Hacker](https://github.com/manu-2006/AI-Digital-Twin-Hacker)
+An educational website-security analysis project with scanning tools, risk scoring, visual reports, and security recommendations.
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+**Technologies:** Python · Flask · JavaScript · Chart.js
 
-**Frontend & backend**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+### [Manu AI](https://github.com/manu-2006/manu-ai)
+A repository for my personal profile, selected work, and technology interests.
 
-**AI, data & tools**  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+## Technologies I'm exploring
 
-## GitHub activity
+**Programming:** Python · JavaScript · TypeScript · C · C++ · Java
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=manu-2006&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manu-2006&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Top languages" />
-</p>
+**Web development:** HTML · CSS · React · Vite · Tailwind CSS
 
----
+**Backend and data:** Flask · FastAPI · PostgreSQL · Supabase
+
+**AI and tools:** TensorFlow · OpenCV · Git · GitHub · Linux
+
+## Currently exploring
+
+I'm continuing to build my knowledge through projects involving AI, computer vision, web applications, and software development. I'm also exploring ideas for better design and editing workflows that support Kannada and other Indian languages.
 
 ## Let's connect
 
-I'm always interested in learning, collaborating, and building meaningful things.
+I'm always happy to learn, share ideas, and connect with people interested in technology.
 
-- 🌐 Website: [manu-ai-psi.vercel.app](https://manu-ai-psi.vercel.app/)
-- 💼 LinkedIn: [manu-kumar-p](https://www.linkedin.com/in/manu-kumar-p)
-- 📧 Email: [its.manukumar13@gmail.com](mailto:its.manukumar13@gmail.com)
+- **Website:** https://manu-ai-psi.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/manu-kumar-p
+- **GitHub:** https://github.com/manu-2006
+- **Email:** its.manukumar13@gmail.com
 
-<p align="center"><i>Build with curiosity. Improve with every commit.</i></p>
+---
+
+<p align="center"><i>Learn continuously. Build thoughtfully. Keep improving.</i></p>
